@@ -124,7 +124,7 @@ Olá, me chamo Vitor, tenho 19 anos e sou de Porto Alegre (RS). Estudo Ciência 
 
 #
 
-### 📊 Estatísticas no GitHub
+###  Estatísticas no GitHub
 
 <p align="center">
   <img
